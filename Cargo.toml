@@ -1,0 +1,5 @@
+[package]
+name = "real-estate-1031-exchange-ledger"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
